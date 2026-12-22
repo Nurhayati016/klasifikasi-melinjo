@@ -1,4 +1,3 @@
-%%writefile /content/app.py
 from datetime import datetime
 import os
 import numpy as np
